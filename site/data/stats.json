@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-28T11:49:42.019Z",
-  "skills": 26736,
-  "repos": 1160,
+  "generatedAt": "2026-11-29T12:01:12.847Z",
+  "skills": 27265,
+  "repos": 1162,
   "reposScanned": 1323,
   "reposFailed": 34,
   "official": 84,
-  "duplicatesMerged": 13042,
-  "durationSec": 653,
+  "duplicatesMerged": 13356,
+  "durationSec": 667,
   "apiUsed": true,
   "errors": [
     {
@@ -34,12 +34,8 @@
       "error": "skipped: 3233 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
-      "repo": "hashgraph-online/awesome-codex-plugins",
-      "error": "skipped: 3866 SKILL.md files (> 1200), looks like a mirror/dump"
-    },
-    {
       "repo": "mohitagw15856/pm-claude-skills",
-      "error": "skipped: 3058 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 3078 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "brycewang-stanford/Awesome-Journal-Skills",
@@ -88,6 +84,10 @@
     {
       "repo": "openaccountants/openaccountants",
       "error": "skipped: 2596 SKILL.md files (> 1200), looks like a mirror/dump"
+    },
+    {
+      "repo": "Innei/ryugi",
+      "error": "duplicate of Innei/artideck (same HEAD)"
     },
     {
       "repo": "tjqscott/dory",
