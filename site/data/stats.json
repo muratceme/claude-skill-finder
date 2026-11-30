@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-11-29T12:01:12.847Z",
-  "skills": 27265,
+  "generatedAt": "2026-11-30T13:38:54.096Z",
+  "skills": 27151,
   "repos": 1162,
   "reposScanned": 1323,
-  "reposFailed": 34,
+  "reposFailed": 35,
   "official": 84,
-  "duplicatesMerged": 13356,
-  "durationSec": 667,
+  "duplicatesMerged": 13541,
+  "durationSec": 683,
   "apiUsed": true,
   "errors": [
     {
       "repo": "sickn33/agentic-awesome-skills",
-      "error": "skipped: 10108 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 10151 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "brycewang-stanford/Auto-Empirical-Research-Skills",
@@ -35,7 +35,7 @@
     },
     {
       "repo": "mohitagw15856/pm-claude-skills",
-      "error": "skipped: 3078 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 3098 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "brycewang-stanford/Awesome-Journal-Skills",
@@ -83,7 +83,7 @@
     },
     {
       "repo": "openaccountants/openaccountants",
-      "error": "skipped: 2596 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 2601 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "Innei/ryugi",
@@ -96,6 +96,10 @@
     {
       "repo": "kyy-logs/code-review-skill",
       "error": "duplicate of kyy-logs/code-review-gate-skill (same HEAD)"
+    },
+    {
+      "repo": "digitalsamba/claude-code-video-toolkit",
+      "error": "duplicate of digitalsamba/agent-video-toolkit (same HEAD)"
     },
     {
       "repo": "9929y/genai-mesh-gradient",
