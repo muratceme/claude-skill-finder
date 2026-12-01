@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-11-30T13:38:54.096Z",
-  "skills": 27151,
-  "repos": 1162,
+  "generatedAt": "2026-12-01T21:07:25.618Z",
+  "skills": 27251,
+  "repos": 1160,
   "reposScanned": 1323,
-  "reposFailed": 35,
+  "reposFailed": 36,
   "official": 84,
-  "duplicatesMerged": 13541,
-  "durationSec": 683,
+  "duplicatesMerged": 13566,
+  "durationSec": 717,
   "apiUsed": true,
   "errors": [
     {
       "repo": "sickn33/agentic-awesome-skills",
-      "error": "skipped: 10151 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 10198 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "brycewang-stanford/Auto-Empirical-Research-Skills",
@@ -35,7 +35,7 @@
     },
     {
       "repo": "mohitagw15856/pm-claude-skills",
-      "error": "skipped: 3098 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 3114 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "brycewang-stanford/Awesome-Journal-Skills",
@@ -48,6 +48,10 @@
     {
       "repo": "nowork-studio/NotFair",
       "error": "duplicate of nowork-studio/notfair-plugin (same HEAD)"
+    },
+    {
+      "repo": "EmblemCompany/Agent-skills",
+      "error": "Command failed: git clone -q --depth 1 --single-branch --no-tags --filter=blob:limit=512k --no-checkout -c core.longpaths=true https://github.com/EmblemCompany/Agent-skills.git /home/runner/work/claud"
     },
     {
       "repo": "huifer/Claude-Ally-Health",
@@ -147,7 +151,7 @@
     },
     {
       "repo": "tonone-ai/tonone",
-      "error": "skipped: 1690 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 1777 SKILL.md files (> 1200), looks like a mirror/dump"
     }
   ],
   "api": {
