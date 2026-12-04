@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-03T02:16:54.932Z",
-  "skills": 27247,
-  "repos": 1160,
+  "generatedAt": "2026-12-04T04:20:41.414Z",
+  "skills": 27284,
+  "repos": 1165,
   "reposScanned": 1323,
   "reposFailed": 36,
   "official": 84,
-  "duplicatesMerged": 13655,
-  "durationSec": 763,
+  "duplicatesMerged": 13668,
+  "durationSec": 689,
   "apiUsed": true,
   "errors": [
     {
@@ -23,7 +23,7 @@
     },
     {
       "repo": "LeoYeAI/agent-master-skills",
-      "error": "skipped: 3459 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 3460 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "Klotzkette/claude-fuer-deutsches-recht",
