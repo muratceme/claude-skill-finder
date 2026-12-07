@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-06T11:57:00.282Z",
-  "skills": 27356,
-  "repos": 1161,
+  "generatedAt": "2026-12-07T13:22:14.905Z",
+  "skills": 27372,
+  "repos": 1163,
   "reposScanned": 1323,
-  "reposFailed": 36,
+  "reposFailed": 35,
   "official": 84,
-  "duplicatesMerged": 13991,
-  "durationSec": 658,
+  "duplicatesMerged": 14018,
+  "durationSec": 738,
   "apiUsed": true,
   "errors": [
     {
       "repo": "sickn33/agentic-awesome-skills",
-      "error": "skipped: 10671 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 10687 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "brycewang-stanford/Auto-Empirical-Research-Skills",
@@ -35,7 +35,7 @@
     },
     {
       "repo": "mohitagw15856/pm-claude-skills",
-      "error": "skipped: 3114 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 3216 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "brycewang-stanford/Awesome-Journal-Skills",
@@ -56,10 +56,6 @@
     {
       "repo": "huifer/Claude-Ally-Health",
       "error": "duplicate of huifer/WellAlly-health (same HEAD)"
-    },
-    {
-      "repo": "santifer/career-ops",
-      "error": "duplicate of career-ops-hq/career-ops (same HEAD)"
     },
     {
       "repo": "avelikiy/great_cto",
@@ -151,7 +147,7 @@
     },
     {
       "repo": "tonone-ai/tonone",
-      "error": "skipped: 1861 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 1875 SKILL.md files (> 1200), looks like a mirror/dump"
     }
   ],
   "api": {
