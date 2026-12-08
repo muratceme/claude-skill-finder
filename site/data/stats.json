@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-07T13:22:14.905Z",
-  "skills": 27372,
-  "repos": 1163,
+  "generatedAt": "2026-12-08T14:26:19.744Z",
+  "skills": 27406,
+  "repos": 1167,
   "reposScanned": 1323,
-  "reposFailed": 35,
+  "reposFailed": 37,
   "official": 84,
-  "duplicatesMerged": 14018,
-  "durationSec": 738,
+  "duplicatesMerged": 13922,
+  "durationSec": 647,
   "apiUsed": true,
   "errors": [
     {
@@ -27,7 +27,7 @@
     },
     {
       "repo": "Klotzkette/claude-fuer-deutsches-recht",
-      "error": "skipped: 3233 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 3234 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "a5c-ai/babysitter",
@@ -56,6 +56,10 @@
     {
       "repo": "huifer/Claude-Ally-Health",
       "error": "duplicate of huifer/WellAlly-health (same HEAD)"
+    },
+    {
+      "repo": "santifer/career-ops",
+      "error": "duplicate of career-ops-hq/career-ops (same HEAD)"
     },
     {
       "repo": "avelikiy/great_cto",
@@ -88,6 +92,10 @@
     {
       "repo": "Innei/ryugi",
       "error": "duplicate of Innei/artideck (same HEAD)"
+    },
+    {
+      "repo": "OyadotAI/oya-browser",
+      "error": "Command failed: git clone -q --depth 1 --single-branch --no-tags --filter=blob:limit=512k --no-checkout -c core.longpaths=true https://github.com/OyadotAI/oya-browser.git /home/runner/work/claude-skil"
     },
     {
       "repo": "tjqscott/dory",
