@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-09T16:41:09.494Z",
+  "generatedAt": "2026-12-10T18:12:17.464Z",
   "skills": 27491,
-  "repos": 1165,
+  "repos": 1168,
   "reposScanned": 1323,
   "reposFailed": 37,
   "official": 84,
-  "duplicatesMerged": 14033,
-  "durationSec": 691,
+  "duplicatesMerged": 14024,
+  "durationSec": 730,
   "apiUsed": true,
   "errors": [
     {
       "repo": "sickn33/agentic-awesome-skills",
-      "error": "skipped: 10858 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 10861 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "brycewang-stanford/Auto-Empirical-Research-Skills",
@@ -19,7 +19,7 @@
     },
     {
       "repo": "jeremylongshore/tons-of-skills-marketplace",
-      "error": "skipped: 5736 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 5741 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "LeoYeAI/agent-master-skills",
@@ -87,7 +87,7 @@
     },
     {
       "repo": "openaccountants/openaccountants",
-      "error": "skipped: 2601 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 2617 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "Innei/ryugi",
