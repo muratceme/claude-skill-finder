@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-11T19:33:04.926Z",
-  "skills": 27673,
+  "generatedAt": "2026-12-12T18:11:12.766Z",
+  "skills": 27634,
   "repos": 1190,
   "reposScanned": 1323,
-  "reposFailed": 33,
+  "reposFailed": 32,
   "official": 84,
-  "duplicatesMerged": 14063,
-  "durationSec": 576,
+  "duplicatesMerged": 14048,
+  "durationSec": 646,
   "apiUsed": true,
   "errors": [
     {
       "repo": "sickn33/agentic-awesome-skills",
-      "error": "skipped: 10924 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 11045 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "brycewang-stanford/Auto-Empirical-Research-Skills",
@@ -19,11 +19,11 @@
     },
     {
       "repo": "jeremylongshore/tons-of-skills-marketplace",
-      "error": "skipped: 5741 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 5749 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "LeoYeAI/agent-master-skills",
-      "error": "skipped: 3460 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 3461 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "Klotzkette/claude-fuer-deutsches-recht",
@@ -35,7 +35,7 @@
     },
     {
       "repo": "mohitagw15856/pm-claude-skills",
-      "error": "skipped: 4026 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 4068 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "brycewang-stanford/Awesome-Journal-Skills",
@@ -56,10 +56,6 @@
     {
       "repo": "huifer/Claude-Ally-Health",
       "error": "duplicate of huifer/WellAlly-health (same HEAD)"
-    },
-    {
-      "repo": "santifer/career-ops",
-      "error": "duplicate of career-ops-hq/career-ops (same HEAD)"
     },
     {
       "repo": "avelikiy/great_cto",
