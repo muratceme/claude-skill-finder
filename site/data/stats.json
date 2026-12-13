@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-12T18:11:12.766Z",
-  "skills": 27634,
-  "repos": 1190,
+  "generatedAt": "2026-12-13T17:40:17.138Z",
+  "skills": 27937,
+  "repos": 1192,
   "reposScanned": 1323,
-  "reposFailed": 32,
+  "reposFailed": 33,
   "official": 84,
-  "duplicatesMerged": 14048,
-  "durationSec": 646,
+  "duplicatesMerged": 14693,
+  "durationSec": 644,
   "apiUsed": true,
   "errors": [
     {
       "repo": "sickn33/agentic-awesome-skills",
-      "error": "skipped: 11045 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 11960 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "brycewang-stanford/Auto-Empirical-Research-Skills",
@@ -19,11 +19,11 @@
     },
     {
       "repo": "jeremylongshore/tons-of-skills-marketplace",
-      "error": "skipped: 5749 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 5755 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "LeoYeAI/agent-master-skills",
-      "error": "skipped: 3461 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 3462 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "Klotzkette/claude-fuer-deutsches-recht",
@@ -58,6 +58,10 @@
       "error": "duplicate of huifer/WellAlly-health (same HEAD)"
     },
     {
+      "repo": "santifer/career-ops",
+      "error": "duplicate of career-ops-hq/career-ops (same HEAD)"
+    },
+    {
       "repo": "avelikiy/great_cto",
       "error": "Command failed: git clone -q --depth 1 --single-branch --no-tags --filter=blob:limit=512k --no-checkout -c core.longpaths=true https://github.com/avelikiy/great_cto.git /home/runner/work/claude-skill-"
     },
@@ -84,6 +88,10 @@
     {
       "repo": "openaccountants/openaccountants",
       "error": "skipped: 2619 SKILL.md files (> 1200), looks like a mirror/dump"
+    },
+    {
+      "repo": "sno-ai/sno-station-skills",
+      "error": "duplicate of sno-ai/agent-skills (same HEAD)"
     },
     {
       "repo": "Innei/ryugi",
@@ -132,10 +140,6 @@
     {
       "repo": "moveju112/rule-architect",
       "error": "Command failed: git clone -q --depth 1 --single-branch --no-tags --filter=blob:limit=512k --no-checkout -c core.longpaths=true https://github.com/moveju112/rule-architect.git /home/runner/work/claude-"
-    },
-    {
-      "repo": "raintree-technology/claude-starter",
-      "error": "Command failed: git clone -q --depth 1 --single-branch --no-tags --filter=blob:limit=512k --no-checkout -c core.longpaths=true https://github.com/raintree-technology/claude-starter.git /home/runner/wo"
     }
   ],
   "api": {
