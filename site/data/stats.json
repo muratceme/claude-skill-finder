@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-13T17:40:17.138Z",
-  "skills": 27937,
-  "repos": 1192,
+  "generatedAt": "2026-12-14T19:12:52.498Z",
+  "skills": 27880,
+  "repos": 1190,
   "reposScanned": 1323,
   "reposFailed": 33,
   "official": 84,
-  "duplicatesMerged": 14693,
-  "durationSec": 644,
+  "duplicatesMerged": 14598,
+  "durationSec": 766,
   "apiUsed": true,
   "errors": [
     {
       "repo": "sickn33/agentic-awesome-skills",
-      "error": "skipped: 11960 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 11962 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "brycewang-stanford/Auto-Empirical-Research-Skills",
@@ -27,7 +27,7 @@
     },
     {
       "repo": "Klotzkette/claude-fuer-deutsches-recht",
-      "error": "skipped: 3235 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 3252 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "a5c-ai/babysitter",
