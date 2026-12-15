@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-14T19:12:52.498Z",
-  "skills": 27880,
-  "repos": 1190,
+  "generatedAt": "2026-12-15T23:07:35.256Z",
+  "skills": 27998,
+  "repos": 1195,
   "reposScanned": 1323,
-  "reposFailed": 33,
+  "reposFailed": 29,
   "official": 84,
-  "duplicatesMerged": 14598,
-  "durationSec": 766,
+  "duplicatesMerged": 14678,
+  "durationSec": 659,
   "apiUsed": true,
   "errors": [
     {
       "repo": "sickn33/agentic-awesome-skills",
-      "error": "skipped: 11962 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 12054 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "brycewang-stanford/Auto-Empirical-Research-Skills",
@@ -42,16 +42,16 @@
       "error": "skipped: 4166 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
+      "repo": "awss1i/assay",
+      "error": "Command failed: git clone -q --depth 1 --single-branch --no-tags --filter=blob:limit=512k --no-checkout -c core.longpaths=true https://github.com/awss1i/assay.git /home/runner/work/claude-skill-finder"
+    },
+    {
       "repo": "K-Dense-AI/claude-scientific-skills",
       "error": "duplicate of K-Dense-AI/scientific-agent-skills (same HEAD)"
     },
     {
       "repo": "nowork-studio/NotFair",
       "error": "duplicate of nowork-studio/notfair-plugin (same HEAD)"
-    },
-    {
-      "repo": "EmblemCompany/Agent-skills",
-      "error": "Command failed: git clone -q --depth 1 --single-branch --no-tags --filter=blob:limit=512k --no-checkout -c core.longpaths=true https://github.com/EmblemCompany/Agent-skills.git /home/runner/work/claud"
     },
     {
       "repo": "huifer/Claude-Ally-Health",
@@ -90,16 +90,20 @@
       "error": "skipped: 2619 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
+      "repo": "Egonex-AI/Understand-Anything",
+      "error": "duplicate of KnowifyLab/Understand-Anything (same HEAD)"
+    },
+    {
       "repo": "sno-ai/sno-station-skills",
       "error": "duplicate of sno-ai/agent-skills (same HEAD)"
     },
     {
-      "repo": "Innei/ryugi",
-      "error": "duplicate of Innei/artideck (same HEAD)"
-    },
-    {
       "repo": "OyadotAI/oya-browser",
       "error": "Command failed: git clone -q --depth 1 --single-branch --no-tags --filter=blob:limit=512k --no-checkout -c core.longpaths=true https://github.com/OyadotAI/oya-browser.git /home/runner/work/claude-skil"
+    },
+    {
+      "repo": "EmblemCompany/Agent-skills",
+      "error": "Command failed: git clone -q --depth 1 --single-branch --no-tags --filter=blob:limit=512k --no-checkout -c core.longpaths=true https://github.com/EmblemCompany/Agent-skills.git /home/runner/work/claud"
     },
     {
       "repo": "tjqscott/dory",
@@ -108,10 +112,6 @@
     {
       "repo": "kyy-logs/code-review-skill",
       "error": "duplicate of kyy-logs/code-review-gate-skill (same HEAD)"
-    },
-    {
-      "repo": "digitalsamba/claude-code-video-toolkit",
-      "error": "duplicate of digitalsamba/agent-video-toolkit (same HEAD)"
     },
     {
       "repo": "9929y/genai-mesh-gradient",
@@ -124,22 +124,6 @@
     {
       "repo": "owner/repo",
       "error": "Command failed: git clone -q --depth 1 --single-branch --no-tags --filter=blob:limit=512k --no-checkout -c core.longpaths=true https://github.com/owner/repo.git /home/runner/work/claude-skill-finder/c"
-    },
-    {
-      "repo": "moveju112/skill_verify",
-      "error": "Command failed: git clone -q --depth 1 --single-branch --no-tags --filter=blob:limit=512k --no-checkout -c core.longpaths=true https://github.com/moveju112/skill_verify.git /home/runner/work/claude-sk"
-    },
-    {
-      "repo": "laulauraluo/ai-code-review-triage",
-      "error": "duplicate of laulauraluo/looks-good-to-ai (same HEAD)"
-    },
-    {
-      "repo": "hanshs474/kavel-image-skill",
-      "error": "Command failed: git clone -q --depth 1 --single-branch --no-tags --filter=blob:limit=512k --no-checkout -c core.longpaths=true https://github.com/hanshs474/kavel-image-skill.git /home/runner/work/clau"
-    },
-    {
-      "repo": "moveju112/rule-architect",
-      "error": "Command failed: git clone -q --depth 1 --single-branch --no-tags --filter=blob:limit=512k --no-checkout -c core.longpaths=true https://github.com/moveju112/rule-architect.git /home/runner/work/claude-"
     }
   ],
   "api": {
