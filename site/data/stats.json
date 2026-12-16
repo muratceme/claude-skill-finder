@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-15T23:07:35.256Z",
-  "skills": 27998,
-  "repos": 1195,
+  "generatedAt": "2026-12-16T14:27:10.391Z",
+  "skills": 28111,
+  "repos": 1197,
   "reposScanned": 1323,
   "reposFailed": 29,
   "official": 84,
-  "duplicatesMerged": 14678,
-  "durationSec": 659,
+  "duplicatesMerged": 14750,
+  "durationSec": 748,
   "apiUsed": true,
   "errors": [
     {
       "repo": "sickn33/agentic-awesome-skills",
-      "error": "skipped: 12054 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 12095 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "brycewang-stanford/Auto-Empirical-Research-Skills",
@@ -27,7 +27,7 @@
     },
     {
       "repo": "Klotzkette/claude-fuer-deutsches-recht",
-      "error": "skipped: 3252 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 3268 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "a5c-ai/babysitter",
@@ -90,10 +90,6 @@
       "error": "skipped: 2619 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
-      "repo": "Egonex-AI/Understand-Anything",
-      "error": "duplicate of KnowifyLab/Understand-Anything (same HEAD)"
-    },
-    {
       "repo": "sno-ai/sno-station-skills",
       "error": "duplicate of sno-ai/agent-skills (same HEAD)"
     },
@@ -112,6 +108,10 @@
     {
       "repo": "kyy-logs/code-review-skill",
       "error": "duplicate of kyy-logs/code-review-gate-skill (same HEAD)"
+    },
+    {
+      "repo": "digitalsamba/claude-code-video-toolkit",
+      "error": "duplicate of digitalsamba/agent-video-toolkit (same HEAD)"
     },
     {
       "repo": "9929y/genai-mesh-gradient",
