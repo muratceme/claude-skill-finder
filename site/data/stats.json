@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-16T14:27:10.391Z",
-  "skills": 28111,
-  "repos": 1197,
+  "generatedAt": "2026-12-17T09:52:19.202Z",
+  "skills": 27952,
+  "repos": 1194,
   "reposScanned": 1323,
-  "reposFailed": 29,
+  "reposFailed": 30,
   "official": 84,
-  "duplicatesMerged": 14750,
-  "durationSec": 748,
+  "duplicatesMerged": 14732,
+  "durationSec": 669,
   "apiUsed": true,
   "errors": [
     {
       "repo": "sickn33/agentic-awesome-skills",
-      "error": "skipped: 12095 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 12099 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "brycewang-stanford/Auto-Empirical-Research-Skills",
@@ -19,7 +19,7 @@
     },
     {
       "repo": "jeremylongshore/tons-of-skills-marketplace",
-      "error": "skipped: 5755 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 5717 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "LeoYeAI/agent-master-skills",
@@ -88,6 +88,10 @@
     {
       "repo": "openaccountants/openaccountants",
       "error": "skipped: 2619 SKILL.md files (> 1200), looks like a mirror/dump"
+    },
+    {
+      "repo": "Egonex-AI/Understand-Anything",
+      "error": "duplicate of KnowifyLab/Understand-Anything (same HEAD)"
     },
     {
       "repo": "sno-ai/sno-station-skills",
