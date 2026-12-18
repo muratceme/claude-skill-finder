@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-17T09:52:19.202Z",
-  "skills": 27952,
+  "generatedAt": "2026-12-18T09:41:18.151Z",
+  "skills": 28330,
   "repos": 1194,
   "reposScanned": 1323,
   "reposFailed": 30,
   "official": 84,
-  "duplicatesMerged": 14732,
-  "durationSec": 669,
+  "duplicatesMerged": 14981,
+  "durationSec": 781,
   "apiUsed": true,
   "errors": [
     {
       "repo": "sickn33/agentic-awesome-skills",
-      "error": "skipped: 12099 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 12157 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "brycewang-stanford/Auto-Empirical-Research-Skills",
@@ -23,7 +23,7 @@
     },
     {
       "repo": "LeoYeAI/agent-master-skills",
-      "error": "skipped: 3462 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 3476 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "Klotzkette/claude-fuer-deutsches-recht",
