@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-18T09:41:18.151Z",
-  "skills": 28330,
+  "generatedAt": "2026-12-19T09:15:47.084Z",
+  "skills": 28813,
   "repos": 1194,
   "reposScanned": 1323,
   "reposFailed": 30,
   "official": 84,
-  "duplicatesMerged": 14981,
-  "durationSec": 781,
+  "duplicatesMerged": 15009,
+  "durationSec": 656,
   "apiUsed": true,
   "errors": [
     {
       "repo": "sickn33/agentic-awesome-skills",
-      "error": "skipped: 12157 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 12196 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "brycewang-stanford/Auto-Empirical-Research-Skills",
@@ -35,7 +35,7 @@
     },
     {
       "repo": "mohitagw15856/pm-claude-skills",
-      "error": "skipped: 4068 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 4141 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "brycewang-stanford/Awesome-Journal-Skills",
