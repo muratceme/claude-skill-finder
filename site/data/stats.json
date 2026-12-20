@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-19T09:15:47.084Z",
-  "skills": 28813,
-  "repos": 1194,
+  "generatedAt": "2026-12-20T09:26:56.544Z",
+  "skills": 28825,
+  "repos": 1195,
   "reposScanned": 1323,
-  "reposFailed": 30,
+  "reposFailed": 29,
   "official": 84,
-  "duplicatesMerged": 15009,
-  "durationSec": 656,
+  "duplicatesMerged": 15198,
+  "durationSec": 652,
   "apiUsed": true,
   "errors": [
     {
       "repo": "sickn33/agentic-awesome-skills",
-      "error": "skipped: 12196 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 12241 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "brycewang-stanford/Auto-Empirical-Research-Skills",
@@ -19,11 +19,11 @@
     },
     {
       "repo": "jeremylongshore/tons-of-skills-marketplace",
-      "error": "skipped: 5717 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 5681 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "LeoYeAI/agent-master-skills",
-      "error": "skipped: 3476 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 3470 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "Klotzkette/claude-fuer-deutsches-recht",
@@ -36,10 +36,6 @@
     {
       "repo": "mohitagw15856/pm-claude-skills",
       "error": "skipped: 4141 SKILL.md files (> 1200), looks like a mirror/dump"
-    },
-    {
-      "repo": "brycewang-stanford/Awesome-Journal-Skills",
-      "error": "skipped: 4166 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "awss1i/assay",
