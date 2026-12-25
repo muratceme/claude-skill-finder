@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-24T10:24:28.908Z",
-  "skills": 29228,
-  "repos": 1192,
+  "generatedAt": "2026-12-25T10:32:09.331Z",
+  "skills": 29363,
+  "repos": 1190,
   "reposScanned": 1323,
-  "reposFailed": 31,
+  "reposFailed": 33,
   "official": 84,
-  "duplicatesMerged": 15442,
-  "durationSec": 747,
+  "duplicatesMerged": 15498,
+  "durationSec": 646,
   "apiUsed": true,
   "errors": [
     {
       "repo": "sickn33/agentic-awesome-skills",
-      "error": "skipped: 12397 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 12458 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "brycewang-stanford/Auto-Empirical-Research-Skills",
@@ -19,7 +19,7 @@
     },
     {
       "repo": "jeremylongshore/tons-of-skills-marketplace",
-      "error": "skipped: 5706 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 5694 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "LeoYeAI/agent-master-skills",
@@ -56,6 +56,10 @@
     {
       "repo": "huifer/Claude-Ally-Health",
       "error": "duplicate of huifer/WellAlly-health (same HEAD)"
+    },
+    {
+      "repo": "santifer/career-ops",
+      "error": "duplicate of career-ops-hq/career-ops (same HEAD)"
     },
     {
       "repo": "avelikiy/great_cto",
@@ -104,6 +108,10 @@
     {
       "repo": "OyadotAI/oya-browser",
       "error": "Command failed: git clone -q --depth 1 --single-branch --no-tags --filter=blob:limit=512k --no-checkout -c core.longpaths=true https://github.com/OyadotAI/oya-browser.git /home/runner/work/claude-skil"
+    },
+    {
+      "repo": "441777523/gemini-local-master-hub",
+      "error": "Command failed: git clone -q --depth 1 --single-branch --no-tags --filter=blob:limit=512k --no-checkout -c core.longpaths=true https://github.com/441777523/gemini-local-master-hub.git /home/runner/wor"
     },
     {
       "repo": "EmblemCompany/Agent-skills",
