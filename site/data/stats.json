@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-27T10:20:17.627Z",
-  "skills": 29424,
-  "repos": 1189,
+  "generatedAt": "2026-12-28T11:27:51.558Z",
+  "skills": 29666,
+  "repos": 1191,
   "reposScanned": 1323,
-  "reposFailed": 32,
+  "reposFailed": 34,
   "official": 84,
-  "duplicatesMerged": 15568,
-  "durationSec": 672,
+  "duplicatesMerged": 15491,
+  "durationSec": 703,
   "apiUsed": true,
   "errors": [
     {
       "repo": "sickn33/agentic-awesome-skills",
-      "error": "skipped: 12552 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 12643 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "brycewang-stanford/Auto-Empirical-Research-Skills",
@@ -35,7 +35,7 @@
     },
     {
       "repo": "mohitagw15856/pm-claude-skills",
-      "error": "skipped: 4141 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 4144 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "aicodedecode/awesome-muse-skills",
@@ -98,6 +98,10 @@
       "error": "skipped: 2619 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
+      "repo": "Egonex-AI/Understand-Anything",
+      "error": "duplicate of KnowifyLab/Understand-Anything (same HEAD)"
+    },
+    {
       "repo": "sno-ai/sno-station-skills",
       "error": "duplicate of sno-ai/agent-skills (same HEAD)"
     },
@@ -124,6 +128,10 @@
     {
       "repo": "digitalsamba/claude-code-video-toolkit",
       "error": "duplicate of digitalsamba/agent-video-toolkit (same HEAD)"
+    },
+    {
+      "repo": "polaroteam/moltdj-skill",
+      "error": "Command failed: git clone -q --depth 1 --single-branch --no-tags --filter=blob:limit=512k --no-checkout -c core.longpaths=true https://github.com/polaroteam/moltdj-skill.git /home/runner/work/claude-s"
     },
     {
       "repo": "9929y/genai-mesh-gradient",
