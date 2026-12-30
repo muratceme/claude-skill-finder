@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-29T11:00:31.816Z",
-  "skills": 29627,
-  "repos": 1191,
+  "generatedAt": "2026-12-30T10:50:46.920Z",
+  "skills": 29604,
+  "repos": 1190,
   "reposScanned": 1323,
   "reposFailed": 34,
   "official": 84,
-  "duplicatesMerged": 15520,
-  "durationSec": 654,
+  "duplicatesMerged": 15515,
+  "durationSec": 760,
   "apiUsed": true,
   "errors": [
     {
       "repo": "sickn33/agentic-awesome-skills",
-      "error": "skipped: 12700 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 12726 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "brycewang-stanford/Auto-Empirical-Research-Skills",
@@ -35,11 +35,11 @@
     },
     {
       "repo": "mohitagw15856/pm-claude-skills",
-      "error": "skipped: 4144 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 4150 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "aicodedecode/awesome-muse-skills",
-      "error": "skipped: 3511 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 3512 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "awss1i/assay",
