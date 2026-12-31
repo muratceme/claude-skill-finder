@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-30T10:50:46.920Z",
-  "skills": 29604,
-  "repos": 1190,
+  "generatedAt": "2026-12-31T10:54:08.422Z",
+  "skills": 29821,
+  "repos": 1192,
   "reposScanned": 1323,
   "reposFailed": 34,
   "official": 84,
-  "duplicatesMerged": 15515,
-  "durationSec": 760,
+  "duplicatesMerged": 15597,
+  "durationSec": 711,
   "apiUsed": true,
   "errors": [
     {
       "repo": "sickn33/agentic-awesome-skills",
-      "error": "skipped: 12726 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 12838 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "brycewang-stanford/Auto-Empirical-Research-Skills",
