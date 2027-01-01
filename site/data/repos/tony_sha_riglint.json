@@ -1,0 +1,1 @@
+{"repo":"tony-sha/riglint","skills":{"tony-sha-riglint-riglint":{"description":"Audit AI coding agent rigs (CLAUDE.md, AGENTS.md, Cursor, Gemini, MCP configs, SKILL.md) for Context Tax, trigger collisions, rule contradictions, dead refs, and cross-agent drift. Do NOT use for runtime malware or secret scanning — use SkillSpector instead.","size":7454,"copies":[]}}}

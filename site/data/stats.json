@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-31T10:54:08.422Z",
-  "skills": 29821,
-  "repos": 1192,
+  "generatedAt": "2027-01-01T11:07:15.688Z",
+  "skills": 30064,
+  "repos": 1197,
   "reposScanned": 1323,
-  "reposFailed": 34,
+  "reposFailed": 29,
   "official": 84,
-  "duplicatesMerged": 15597,
-  "durationSec": 711,
+  "duplicatesMerged": 15618,
+  "durationSec": 630,
   "apiUsed": true,
   "errors": [
     {
       "repo": "sickn33/agentic-awesome-skills",
-      "error": "skipped: 12838 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 12842 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "brycewang-stanford/Auto-Empirical-Research-Skills",
@@ -23,7 +23,7 @@
     },
     {
       "repo": "LeoYeAI/agent-master-skills",
-      "error": "skipped: 3471 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 3479 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "Klotzkette/claude-fuer-deutsches-recht",
@@ -39,11 +39,7 @@
     },
     {
       "repo": "aicodedecode/awesome-muse-skills",
-      "error": "skipped: 3512 SKILL.md files (> 1200), looks like a mirror/dump"
-    },
-    {
-      "repo": "awss1i/assay",
-      "error": "Command failed: git clone -q --depth 1 --single-branch --no-tags --filter=blob:limit=512k --no-checkout -c core.longpaths=true https://github.com/awss1i/assay.git /home/runner/work/claude-skill-finder"
+      "error": "skipped: 3519 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "K-Dense-AI/claude-scientific-skills",
@@ -74,24 +70,16 @@
       "error": "duplicate of Forward-Future/loopy (same HEAD)"
     },
     {
+      "repo": "awss1i/assay",
+      "error": "Command failed: git clone -q --depth 1 --single-branch --no-tags --filter=blob:limit=512k --no-checkout -c core.longpaths=true https://github.com/awss1i/assay.git /home/runner/work/claude-skill-finder"
+    },
+    {
       "repo": "example-org/sdk",
       "error": "Command failed: git clone -q --depth 1 --single-branch --no-tags --filter=blob:limit=512k --no-checkout -c core.longpaths=true https://github.com/example-org/sdk.git /home/runner/work/claude-skill-fin"
     },
     {
       "repo": "anthropics/anthropic-cookbook",
       "error": "duplicate of anthropics/claude-cookbooks (same HEAD)"
-    },
-    {
-      "repo": "degausai/wonda",
-      "error": "Command failed: git clone -q --depth 1 --single-branch --no-tags --filter=blob:limit=512k --no-checkout -c core.longpaths=true https://github.com/degausai/wonda.git /home/runner/work/claude-skill-find"
-    },
-    {
-      "repo": "explorium-ai/vibeprospecting-plugin",
-      "error": "Command failed: git clone -q --depth 1 --single-branch --no-tags --filter=blob:limit=512k --no-checkout -c core.longpaths=true https://github.com/explorium-ai/vibeprospecting-plugin.git /home/runner/w"
-    },
-    {
-      "repo": "kaitoInfra/twitterapi-io",
-      "error": "Command failed: git clone -q --depth 1 --single-branch --no-tags --filter=blob:limit=512k --no-checkout -c core.longpaths=true https://github.com/kaitoInfra/twitterapi-io.git /home/runner/work/claude-"
     },
     {
       "repo": "openaccountants/openaccountants",
@@ -104,14 +92,6 @@
     {
       "repo": "sno-ai/sno-station-skills",
       "error": "duplicate of sno-ai/agent-skills (same HEAD)"
-    },
-    {
-      "repo": "OyadotAI/oya-browser",
-      "error": "Command failed: git clone -q --depth 1 --single-branch --no-tags --filter=blob:limit=512k --no-checkout -c core.longpaths=true https://github.com/OyadotAI/oya-browser.git /home/runner/work/claude-skil"
-    },
-    {
-      "repo": "441777523/gemini-local-master-hub",
-      "error": "Command failed: git clone -q --depth 1 --single-branch --no-tags --filter=blob:limit=512k --no-checkout -c core.longpaths=true https://github.com/441777523/gemini-local-master-hub.git /home/runner/wor"
     },
     {
       "repo": "EmblemCompany/Agent-skills",
