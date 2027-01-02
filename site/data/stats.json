@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2027-01-01T11:07:15.688Z",
-  "skills": 30064,
+  "generatedAt": "2027-01-02T10:28:35.084Z",
+  "skills": 30082,
   "repos": 1197,
   "reposScanned": 1323,
   "reposFailed": 29,
   "official": 84,
-  "duplicatesMerged": 15618,
-  "durationSec": 630,
+  "duplicatesMerged": 15863,
+  "durationSec": 879,
   "apiUsed": true,
   "errors": [
     {
       "repo": "sickn33/agentic-awesome-skills",
-      "error": "skipped: 12842 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 12901 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "brycewang-stanford/Auto-Empirical-Research-Skills",
@@ -39,7 +39,7 @@
     },
     {
       "repo": "aicodedecode/awesome-muse-skills",
-      "error": "skipped: 3519 SKILL.md files (> 1200), looks like a mirror/dump"
+      "error": "skipped: 3521 SKILL.md files (> 1200), looks like a mirror/dump"
     },
     {
       "repo": "K-Dense-AI/claude-scientific-skills",
